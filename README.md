@@ -5,7 +5,7 @@
 An intelligent web-based diagnostic tool that leverages deep learning to classify brain tumors from MRI scans. The system runs entirely in the browser using ONNX Runtime, ensuring privacy and accessibility.
 
 <p align="center">
-  <img width="631" alt="BTCS AI analysis report showing a Glioma classification with confidence score and a probability distribution across all four tumor types" src="https://github.com/user-attachments/assets/3e6bad0a-713f-41f3-a654-a5e7aa9c9264" />
+  <img width="631" alt="BTCS AI analysis report showing a Glioma classification with confidence score and a probability distribution across all four classes" src="https://github.com/user-attachments/assets/3e6bad0a-713f-41f3-a654-a5e7aa9c9264" />
 </p>
 
 <p align="center">
@@ -35,13 +35,13 @@ An intelligent web-based diagnostic tool that leverages deep learning to classif
 - **🎯 Real-time AI Classification**: Instant brain tumor classification with confidence scores
 - **🔒 Privacy-First**: All processing happens locally in your browser — no data is sent to servers
 - **⚡ Fast Processing**: YOLOv8 model optimized for quick inference (~9ms)
-- **📊 Detailed Analytics**: Probability distribution across all tumor types
+- **📊 Detailed Analytics**: Probability distribution across all four classes
 - **🎨 Modern UI**: Beautiful, responsive interface built with React and Tailwind CSS
 - **📱 Mobile Friendly**: Works seamlessly on desktop, tablet, and mobile devices
 
 ## Tumor Classification Types
 
-The system can classify four types of brain tumors:
+The system classifies each MRI scan into one of four classes: three tumor types, or no tumor.
 
 1. **Glioma** — A tumor in glial cells of the brain and spinal cord
 2. **Meningioma** — A tumor in the membranes surrounding the brain
